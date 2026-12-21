@@ -7,7 +7,8 @@ the tag, the months and the thriving pot are grievances only a
 houseplant would have, and anyone who has kept watering a dead plant
 feels accused. Deadpan, compact, 129 characters. It won the first blind
 round 10/10 against decoys, and this dialogue variant won the mutation
-round 8/8 with decoys bottom again.
+round 8/8 with decoys bottom again. The final beat is the pot, not the
+plant: what thrived on neglect was never alive to begin with.
 """
 
 import os
